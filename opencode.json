@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "references": {
+    "argument-parser": {
+      "repository": "apple/swift-argument-parser",
+      "description": "Reference implementation for CLI parsing and command conventions"
+    },
+    "homebrew-tap": {
+      "repository": "LMLiam/homebrew-tap",
+      "description": "Related release and Homebrew distribution repository"
+    }
+  }
+}
